@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Local TLS certificates
+certs/*.key
+certs/*.crt
